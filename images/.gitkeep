@@ -1,0 +1,11 @@
+# このディレクトリに画像データを配置します。
+# 詳しい配置方法は ../README.md の「画像データの配置」を参照してください。
+#
+#   images/
+#   ├── nw_kyoei-hirakata_1/
+#   │   └── <YYYYMMDD>/
+#   │       └── <HHMMSS>.<frac>_<Label>_[nil_nil_nil_nil].jpg
+#   ├── nw_kyoei-hirakata_2/
+#   └── nw_kyoei-hirakata_3/
+#
+# 画像データ自体は Git 管理対象外です (.gitignore 済み)。
